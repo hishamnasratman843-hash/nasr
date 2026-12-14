@@ -1,0 +1,12 @@
+{
+  "name": "Act PRO - Phone Repair Toolkit",
+  "short_name": "Act PRO",
+  "description": "منصة فني صيانة الهواتف",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}

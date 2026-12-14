@@ -1,0 +1,8 @@
+{
+  "appId": "com.actpro.repair",
+  "appName": "Act PRO",
+  "webDir": "web",
+  "server": {
+    "androidScheme": "https"
+  }
+}

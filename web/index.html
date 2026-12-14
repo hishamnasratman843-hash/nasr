@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="منصة Act PRO لإدارة أعمال فني صيانة الهواتف"><link rel="manifest" href="manifest.webmanifest"><title>Act PRO</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="entry" class="entry-screen">
+  <div class="entry-brand">
+    <div class="act-logo"><span>ACT</span><i>✦</i></div>
+    <div class="entry-name">Act <b>PRO</b></div>
+    <p>مركز الصيانة الذكي للهواتف</p>
+  </div>
+  <form id="loginForm" class="login-card">
+    <h1>أهلاً بيك</h1><p>سجّل دخولك وابدأ إدارة شغلك باحتراف</p>
+    <label for="loginUser">اسم المستخدم</label>
+    <input class="field" id="loginUser" autocomplete="username" placeholder="اكتب اسم المستخدم" required>
+    <label for="loginPass">كلمة المرور</label>
+    <input class="field" id="loginPass" type="password" autocomplete="current-password" placeholder="اكتب كلمة المرور" required>
+    <button class="btn login-submit" type="submit">دخول إلى البرنامج</button>
+    <small class="login-note">نسخة تجريبية: تسجيل الدخول هنا محلي للعرض فقط، وليس نظام حماية أو حسابات حقيقي.</small>
+  </form>
+</div>
+<div class="app-shell hidden" id="appShell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">ACT</div><div><b>Act PRO</b><small>منصة صيانة الهواتف</small></div></div>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav id="nav"></nav>
+    <div class="side-note"><span class="dot"></span> نسخة تجريبية محلية</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="القائمة">☰</button><div><b id="pageTitle">الرئيسية</b><small>مساحة عمل فني الصيانة</small></div><div class="top-actions"><span class="status">● جاهز</span><button class="icon-btn" id="themeBtn" title="تغيير المظهر">◐</button></div></header>
+    <section class="content"><div id="view"></div></section>
+    <footer>Act PRO <span>•</span> واجهة صيانة الهواتف</footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+<script>if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {})); }</script>
+</body></html>
